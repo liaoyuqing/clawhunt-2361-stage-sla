@@ -1,0 +1,7 @@
+﻿{"step": "get_as_consultant", "request": "GET /api/sales/stage-sla", "role": "consultant", "status": 200, "stages": ["new", "contacted", "visit_scheduled", "quoting", "contracting"], "new_limit_hours": 24, "sources": ["default"]}
+{"step": "put_as_consultant", "request": "PUT /api/sales/stage-sla", "role": "consultant", "status": 403, "detail": "only the site manager of this site may replace the stage SLA", "rows_after": 0}
+{"step": "put_as_supervisor", "request": "PUT /api/sales/stage-sla", "role": "supervisor", "status": 403, "detail": "only the site manager of this site may replace the stage SLA"}
+{"step": "put_as_site_manager", "request": "PUT /api/sales/stage-sla", "role": "site_manager", "status": 200, "change_log_id": "a807877c-908a-4507-b797-d0f09fd848e1", "new_limit_hours": 36, "active_rows": 5}
+{"step": "get_after_put", "request": "GET /api/sales/stage-sla", "role": "consultant", "status": 200, "new_limit_hours": 36, "new_remind_pct": 70, "new_source": "configured"}
+{"step": "changes_after_put", "request": "GET /api/sales/stage-sla/changes", "status": 200, "rows": 1, "before": [], "after_new_limit": 36}
+{"step": "put_without_identity", "request": "PUT /api/sales/stage-sla", "role": null, "status": 401, "detail": "missing X-User-Id header (IAM stub)"}

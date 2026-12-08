@@ -1,0 +1,4 @@
+﻿s..........................                                              [100%]
+=========================== short test summary info ===========================
+SKIPPED [1] tests\test_migrations.py:28: set TEST_DATABASE_URL to run the migration test against PostgreSQL
+26 passed, 1 skipped in 0.84s
