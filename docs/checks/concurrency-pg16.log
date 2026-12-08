@@ -1,0 +1,13 @@
+﻿# pytest tests/test_scan_concurrency.py -q (PG16, 3 consecutive runs)
+
+## run 1 @ 2026-12-08T10:17:08.8931148+08:00
+.                                                                        [100%]
+1 passed in 6.69s
+
+## run 2 @ 2026-12-08T10:17:18.9668168+08:00
+.                                                                        [100%]
+1 passed in 6.08s
+
+## run 3 @ 2026-12-08T10:17:29.0378280+08:00
+.                                                                        [100%]
+1 passed in 6.04s

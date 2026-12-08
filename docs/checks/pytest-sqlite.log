@@ -1,4 +1,5 @@
-﻿s..........................                                              [100%]
+﻿s.........s.................                                             [100%]
 =========================== short test summary info ===========================
 SKIPPED [1] tests\test_migrations.py:28: set TEST_DATABASE_URL to run the migration test against PostgreSQL
-26 passed, 1 skipped in 0.84s
+SKIPPED [1] tests\test_scan_concurrency.py:30: true concurrent sessions need PostgreSQL; SQLite shares one connection
+26 passed, 2 skipped in 1.03s
